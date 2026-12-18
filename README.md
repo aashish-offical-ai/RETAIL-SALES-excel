@@ -163,7 +163,7 @@ Retail-Sales-Analysis/
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Aashish Gupta**
 
 Aspiring Data Analyst | Excel | SQL | Python | Data Visualization
 
