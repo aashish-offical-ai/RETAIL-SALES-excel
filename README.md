@@ -29,7 +29,7 @@ The dashboard includes a region filter that allows users to explore key performa
 
 Here is a preview of the interactive Excel dashboard (shown with the **North** region selected).
 
-![Retail Sales Dashboard](images/dashboard_screenshot.png)
+![Retail Sales Dashboard](Images/dashboard_screenshot.png)
 
 > The screenshot is a static preview. The region filter and charts can be explored interactively in the Excel workbook.
 
