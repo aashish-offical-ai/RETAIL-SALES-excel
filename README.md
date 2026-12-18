@@ -25,6 +25,14 @@ The workbook contains **1,000 retail orders** for 2026, along with raw data, cle
 
 The dashboard includes a region filter that allows users to explore key performance indicators (KPIs) and sales performance for different regions.
 
+## 🖥️ Dashboard Preview
+
+Here is a preview of the interactive Excel dashboard (shown with the **North** region selected).
+
+![Retail Sales Dashboard](images/dashboard_screenshot.png)
+
+> The screenshot is a static preview. The region filter and charts can be explored interactively in the Excel workbook.
+
 ## 🎯 Project Objectives
 
 - Analyze overall retail sales and profit performance.
